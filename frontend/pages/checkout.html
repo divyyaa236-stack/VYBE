@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — VYBE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/global.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body data-page="checkout">
+  <div id="vybe-header"></div>
+  <main id="main-content" class="section--tight">
+    <div class="container">
+      <header class="mb-6">
+        <span class="eyebrow eyebrow--gold">Secure Atelier Checkout</span>
+        <h1 class="section-header__title">Complete Your Order</h1>
+      </header>
+
+      <div class="checkout-grid">
+        <form id="checkout-form" style="background:var(--bg-surface); border:1px solid var(--border-subtle); padding:var(--space-6);">
+          <div id="checkout-error" class="alert alert--error" hidden></div>
+
+          <h2 style="font-size:var(--text-xl); margin-bottom:var(--space-4);">1. Client Contact</h2>
+          <div class="form-group">
+            <label class="form-label" for="co-email">Email Address *</label>
+            <input id="co-email" name="customer_email" type="email" class="form-input" required>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:var(--space-3);">
+            <div class="form-group">
+              <label class="form-label" for="co-name">Full Name *</label>
+              <input id="co-name" name="customer_name" type="text" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="co-phone">Mobile Phone *</label>
+              <input id="co-phone" name="customer_phone" type="tel" class="form-input" required>
+            </div>
+          </div>
+
+          <h2 style="font-size:var(--text-xl); margin-top:var(--space-5); margin-bottom:var(--space-4);">2. Delivery Address</h2>
+          <div id="saved-addresses-picker" class="mb-4" hidden></div>
+          <div class="form-group">
+            <label class="form-label" for="co-line1">Address Line 1 *</label>
+            <input id="co-line1" name="line1" type="text" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="co-line2">Apartment / Suite / Landmark</label>
+            <input id="co-line2" name="line2" type="text" class="form-input">
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(160px, 1fr)); gap:var(--space-3);">
+            <div class="form-group">
+              <label class="form-label" for="co-city">City *</label>
+              <input id="co-city" name="city" type="text" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="co-state">State *</label>
+              <input id="co-state" name="state" type="text" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="co-pin">PIN Code *</label>
+              <input id="co-pin" name="postal_code" type="text" class="form-input" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="co-country">Country</label>
+            <input id="co-country" name="country" type="text" class="form-input" value="India" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="co-notes">Atelier Delivery Note (Optional)</label>
+            <textarea id="co-notes" name="notes" class="form-textarea" rows="2" placeholder="Gift note or preferred delivery window..."></textarea>
+          </div>
+
+          <h2 style="font-size:var(--text-xl); margin-top:var(--space-5); margin-bottom:var(--space-3);">3. Payment &amp; Verification</h2>
+          <div id="payment-config-note" class="alert alert--info">Checking payment configuration...</div>
+
+          <button type="submit" id="place-order-btn" class="btn btn--primary btn--full mt-4">Place Order</button>
+        </form>
+
+        <aside class="summary-box" id="checkout-summary">
+          <div class="skeleton" style="height:260px;"></div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <div id="vybe-footer"></div>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

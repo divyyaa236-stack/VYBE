@@ -1,0 +1,136 @@
+/* ==========================================================================
+   VYBE — Responsive Breakpoints (Desktop, Laptop, Tablet, Mobile)
+   Zero horizontal overflow guaranteed
+   ========================================================================== */
+
+@media (max-width: 1180px) {
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .collections-mosaic {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .collection-tile--wide {
+    grid-column: 1 / -1;
+    min-height: 380px;
+  }
+
+  .look-showcase,
+  .pdp-layout,
+  .checkout-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pdp-info {
+    position: static;
+  }
+
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .site-nav {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .catalog-layout,
+  .account-grid,
+  .admin-shell,
+  .editorial-split,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-overlay__results {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pdp-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .pdp-thumbs {
+    order: 2;
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .pdp-thumb {
+    flex: 0 0 76px;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-height: 66px;
+  }
+
+  .brand-wordmark {
+    font-size: 1.65rem;
+  }
+
+  .product-grid,
+  .product-grid--3,
+  .collections-mosaic {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+  }
+
+  .section {
+    padding-block: var(--space-7);
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .look-selector-strip {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 0.5rem;
+  }
+
+  .look-thumb {
+    flex: 0 0 42%;
+    scroll-snap-align: start;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .auth-shell {
+    padding: var(--space-5);
+  }
+
+  .hero__media {
+    object-position: 68% 20%;
+  }
+
+  .hero__scrim {
+    background: linear-gradient(
+      180deg,
+      rgba(23, 22, 21, 0.45) 0%,
+      rgba(23, 22, 21, 0.84) 75%
+    );
+  }
+}
+
+@media (max-width: 400px) {
+  .product-grid,
+  .product-grid--3,
+  .collections-mosaic {
+    grid-template-columns: 1fr;
+  }
+}

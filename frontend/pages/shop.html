@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Collection — VYBE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/global.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body data-page="shop">
+  <div id="vybe-header"></div>
+
+  <main id="main-content" class="section--tight">
+    <div class="container">
+      <header class="mb-5">
+        <span class="eyebrow eyebrow--gold">VYBE Ready-to-Wear</span>
+        <h1 id="catalog-heading" class="section-header__title">Shop All Pieces</h1>
+        <p id="catalog-subtitle" class="text-muted mt-2">Architectural luxury silhouettes tailored in silk, wool, and cashmere.</p>
+      </header>
+
+      <div class="catalog-toolbar">
+        <span id="catalog-count" class="eyebrow">Loading pieces...</span>
+        <div style="display:flex; align-items:center; gap:0.75rem;">
+          <label for="catalog-sort" class="form-label" style="margin:0;">Sort</label>
+          <select id="catalog-sort" class="form-select" style="width:auto; min-width:190px;">
+            <option value="newest">Newest Arrivals</option>
+            <option value="price_asc">Price: Low to High</option>
+            <option value="price_desc">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="active-filter-chips" class="active-chips"></div>
+
+      <div class="catalog-layout">
+        <aside class="filter-panel" aria-label="Product filters">
+          <div class="filter-group">
+            <label for="filter-category" class="form-label">Category</label>
+            <select id="filter-category" class="form-select mt-2">
+              <option value="">All Categories</option>
+              <option value="dresses">Dresses</option>
+              <option value="tops">Tops</option>
+              <option value="bottoms">Bottoms</option>
+              <option value="outerwear">Outerwear</option>
+              <option value="accessories">Accessories</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="filter-size" class="form-label">Size</label>
+            <select id="filter-size" class="form-select mt-2">
+              <option value="">All Sizes</option>
+              <option value="XS">XS</option>
+              <option value="S">S</option>
+              <option value="M">M</option>
+              <option value="L">L</option>
+              <option value="One Size">One Size</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="filter-colour" class="form-label">Colour</label>
+            <select id="filter-colour" class="form-select mt-2">
+              <option value="">All Colours</option>
+              <option value="Onyx">Onyx</option>
+              <option value="Ivory">Ivory</option>
+              <option value="Oxblood">Oxblood</option>
+              <option value="Stone">Stone</option>
+              <option value="Champagne">Champagne</option>
+              <option value="Ivory-Gold">Ivory-Gold</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="filter-price" class="form-label">Maximum Price</label>
+            <select id="filter-price" class="form-select mt-2">
+              <option value="">Any Price</option>
+              <option value="12000">Up to ₹12,000</option>
+              <option value="20000">Up to ₹20,000</option>
+              <option value="30000">Up to ₹30,000</option>
+              <option value="50000">Up to ₹50,000</option>
+            </select>
+          </div>
+        </aside>
+
+        <div>
+          <div class="product-grid product-grid--3" id="catalog-grid">
+            <div class="skeleton" style="aspect-ratio:3/4;"></div>
+            <div class="skeleton" style="aspect-ratio:3/4;"></div>
+            <div class="skeleton" style="aspect-ratio:3/4;"></div>
+          </div>
+          <div class="text-center mt-6">
+            <button type="button" id="catalog-load-more" class="btn btn--secondary" hidden>Load More Pieces</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="vybe-footer"></div>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

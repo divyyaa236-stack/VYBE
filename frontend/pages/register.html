@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account — VYBE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/global.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body data-page="register">
+  <div id="vybe-header"></div>
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="auth-shell">
+        <span class="eyebrow eyebrow--gold">Join VYBE</span>
+        <h1 class="mt-2" style="font-size:var(--text-2xl);">Create Client Account</h1>
+        <p class="text-muted mt-2 mb-5" style="font-size:0.9rem;">Receive private atelier invitations, save delivery addresses, and track your orders.</p>
+
+        <div id="register-error" class="alert alert--error" hidden></div>
+        <div id="register-success" class="alert alert--success" hidden></div>
+
+        <form id="register-form">
+          <div class="form-group">
+            <label class="form-label" for="reg-name">Full Name</label>
+            <input id="reg-name" name="full_name" type="text" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="reg-email">Email Address</label>
+            <input id="reg-email" name="email" type="email" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="reg-password">Password (min 8 characters)</label>
+            <input id="reg-password" name="password" type="password" minlength="8" class="form-input" required>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Create Account</button>
+        </form>
+        <p class="mt-4 text-muted" style="font-size:0.85rem;">Already registered? <a href="/login" style="text-decoration:underline;">Sign in here</a>.</p>
+      </div>
+    </div>
+  </main>
+  <div id="vybe-footer"></div>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

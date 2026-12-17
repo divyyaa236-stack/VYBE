@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ — VYBE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/global.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body data-page="static">
+  <div id="vybe-header"></div>
+  <main id="main-content" class="section">
+    <div class="container container--narrow">
+      <header class="mb-6">
+        <span class="eyebrow eyebrow--gold">Client Services</span>
+        <h1 class="section-header__title">Frequently Asked Questions</h1>
+      </header>
+      <div class="accordion">
+        <div class="accordion__item">
+          <button type="button" class="accordion__trigger" data-accordion-trigger aria-expanded="true" aria-controls="faq-1">
+            <span>How does VYBE sizing run?</span><span data-accordion-icon>−</span>
+          </button>
+          <div id="faq-1" class="accordion__panel">All VYBE ready-to-wear follows true international sizing (XS–L). Bias-cut silk gowns are cut to skim naturally without clinging; tailored outerwear allows room for light knitwear layering.</div>
+        </div>
+        <div class="accordion__item">
+          <button type="button" class="accordion__trigger" data-accordion-trigger aria-expanded="false" aria-controls="faq-2">
+            <span>When is shipping complimentary?</span><span data-accordion-icon>+</span>
+          </button>
+          <div id="faq-2" class="accordion__panel" hidden>Orders above ₹15,000 receive complimentary insured courier delivery across India. Orders under ₹15,000 carry a flat ₹450 insured courier charge.</div>
+        </div>
+        <div class="accordion__item">
+          <button type="button" class="accordion__trigger" data-accordion-trigger aria-expanded="false" aria-controls="faq-3">
+            <span>What is your return &amp; exchange window?</span><span data-accordion-icon>+</span>
+          </button>
+          <div id="faq-3" class="accordion__panel" hidden>Unworn pieces with original Atelier tags and garment bags may be returned or exchanged within 14 days of delivery.</div>
+        </div>
+        <div class="accordion__item">
+          <button type="button" class="accordion__trigger" data-accordion-trigger aria-expanded="false" aria-controls="faq-4">
+            <span>Can I apply privilege codes at checkout?</span><span data-accordion-icon>+</span>
+          </button>
+          <div id="faq-4" class="accordion__panel" hidden>Yes. Enter valid privilege codes such as MOMENT15 or ATELIER2500 inside the Order Summary panel at checkout; totals are recalculated securely on our server.</div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <div id="vybe-footer"></div>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

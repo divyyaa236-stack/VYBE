@@ -1,0 +1,102 @@
+/* ==========================================================================
+   VYBE — Design System Tokens
+   Palette: Onyx, Ivory, Muted Gold, Oxblood, Stone, White
+   Typography: Cormorant Garamond (Editorial Display) & DM Sans (UI / Body)
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --color-onyx: #171615;
+  --color-ivory: #F6F3ED;
+  --color-gold: #B49A70;
+  --color-oxblood: #54252D;
+  --color-stone: #D8D2C8;
+  --color-white: #FFFFFF;
+
+  /* Derived Semantic Tones (strictly within brand harmony) */
+  --color-onyx-soft: #2D2B29;
+  --color-onyx-muted: #5C5852;
+  --color-ivory-deep: #ECE7DE;
+  --color-stone-light: #E8E3DA;
+  --color-stone-dark: #B9B1A5;
+  --color-gold-dark: #8C734B;
+  --color-oxblood-dark: #3E1A20;
+  --color-success: #2A5B43;
+  --color-error: #7A232B;
+  --color-warning: #8A6522;
+
+  /* Surface & Text Assignments */
+  --bg-page: var(--color-ivory);
+  --bg-surface: var(--color-white);
+  --bg-subtle: var(--color-ivory-deep);
+  --bg-dark: var(--color-onyx);
+  --text-primary: var(--color-onyx);
+  --text-secondary: var(--color-onyx-muted);
+  --text-inverse: var(--color-ivory);
+  --border-subtle: var(--color-stone);
+  --border-strong: var(--color-onyx);
+  --accent-primary: var(--color-oxblood);
+  --accent-gold: var(--color-gold);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-md: 1.125rem;     /* 18px */
+  --text-lg: 1.375rem;     /* 22px */
+  --text-xl: 1.75rem;      /* 28px */
+  --text-2xl: 2.375rem;    /* 38px */
+  --text-3xl: 3.25rem;     /* 52px */
+  --text-hero: clamp(2.75rem, 6vw, 5.25rem);
+
+  /* Line Heights & Letter Spacing */
+  --leading-tight: 1.08;
+  --leading-snug: 1.25;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.7;
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.08em;
+  --tracking-editorial: 0.16em;
+
+  /* Spacing & Layout */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 6.5rem;
+
+  --container-max: 1440px;
+  --container-narrow: 1080px;
+  --gutter: clamp(1.25rem, 3.5vw, 3.5rem);
+  --header-height: 76px;
+
+  /* Radii (restrained editorial lines) */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 600ms;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-header: 50;
+  --z-dropdown: 60;
+  --z-backdrop: 90;
+  --z-drawer: 100;
+  --z-modal: 110;
+  --z-toast: 120;
+}

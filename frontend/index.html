@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VYBE — Luxury Women's Fashion | OWN THE MOMENT.</title>
+  <meta name="description" content="VYBE — Contemporary luxury womenswear crafted in mulberry silk, double-faced cashmere, and Italian virgin wool. OWN THE MOMENT.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/global.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body data-page="home">
+  <div id="vybe-header"></div>
+
+  <main id="main-content">
+    <!-- 1. Editorial Hero -->
+    <section class="hero" aria-label="Autumn Winter Campaign">
+      <picture>
+        <source srcset="/assets/images/editorial/hero-campaign.webp" type="image/webp">
+        <img class="hero__media" src="/assets/images/editorial/hero-campaign.jpg" alt="Model wearing VYBE Double-Breasted Cashmere Coat over Ivory Silk Dress in sunlit stone gallery" fetchpriority="high" width="1600" height="900">
+      </picture>
+      <div class="hero__scrim"></div>
+      <div class="container">
+        <div class="hero__content reveal is-visible">
+          <span class="eyebrow" style="color:var(--color-gold);">Autumn / Winter Collection</span>
+          <h1 class="hero__title">OWN THE MOMENT.</h1>
+          <p class="hero__copy">
+            Sculpted silhouettes in 22-momme mulberry silk, hand-finished Mongolian cashmere, and architectural wool tailoring.
+          </p>
+          <div class="hero__actions">
+            <a href="/shop" class="btn btn--ivory">Shop Now</a>
+            <a href="/shop-the-look" class="btn btn--secondary" style="color:var(--color-ivory); border-color:var(--color-ivory);">Shop the Look</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. New Arrivals -->
+    <section class="section" aria-labelledby="new-arrivals-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow eyebrow--gold">Just Arrived</span>
+            <h2 id="new-arrivals-heading" class="section-header__title">New Arrivals</h2>
+          </div>
+          <a href="/new-arrivals" class="btn btn--ghost">Explore New In</a>
+        </div>
+        <div class="product-grid" id="home-new-arrivals">
+          <div class="skeleton" style="aspect-ratio:3/4;"></div>
+          <div class="skeleton" style="aspect-ratio:3/4;"></div>
+          <div class="skeleton" style="aspect-ratio:3/4;"></div>
+          <div class="skeleton" style="aspect-ratio:3/4;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Featured Collections Mosaic -->
+    <section class="section section--subtle section--bordered" aria-labelledby="collections-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Curated Edits</span>
+            <h2 id="collections-heading" class="section-header__title">Featured Collections</h2>
+          </div>
+          <a href="/collections" class="btn btn--ghost">All Collections</a>
+        </div>
+        <div class="collections-mosaic" id="home-collections"></div>
+      </div>
+    </section>
+
+    <!-- 4. Shop the Look Preview (Interactive Model Showcase + Side Panel) -->
+    <section class="section section--bordered" aria-labelledby="stl-home-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow eyebrow--oxblood">Signature Experience</span>
+            <h2 id="stl-home-heading" class="section-header__title">Shop the Look</h2>
+          </div>
+          <a href="/shop-the-look" class="btn btn--ghost">Open Full Lookbook</a>
+        </div>
+        <div id="home-look-showcase"></div>
+      </div>
+    </section>
+
+    <!-- 5. Editorial Campaign / Atelier Story -->
+    <section class="section section--dark" aria-labelledby="campaign-heading">
+      <div class="container">
+        <div class="editorial-split reveal">
+          <div class="editorial-split__media">
+            <picture>
+              <source srcset="/assets/images/editorial/atelier-campaign.webp" type="image/webp">
+              <img src="/assets/images/editorial/atelier-campaign.jpg" alt="VYBE Atelier fitting champagne silk evening gown" loading="lazy" width="1440" height="900">
+            </picture>
+          </div>
+          <div>
+            <span class="eyebrow" style="color:var(--color-gold);">The Atelier Campaign</span>
+            <h2 id="campaign-heading" style="font-size:clamp(2.1rem, 3.8vw, 3.25rem); margin-top:var(--space-2); color:var(--color-ivory);">
+              Cut on the Bias.<br>Built for Presence.
+            </h2>
+            <p class="mt-4" style="color:var(--color-stone); line-height:var(--leading-relaxed);">
+              Every VYBE garment begins on a limestone worktable—draped directly on the form before a single pattern is digitized. From French-seamed silk organza to double-faced wool barathea, each piece is constructed to outlast seasons.
+            </p>
+            <div class="mt-6" style="display:flex; gap:var(--space-4); flex-wrap:wrap;">
+              <a href="/about" class="btn btn--ivory">Our Story</a>
+              <a href="/collections/evening-atelier" class="btn btn--secondary" style="color:var(--color-ivory); border-color:var(--color-stone);">Evening Atelier</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Newsletter -->
+    <section class="section section--subtle" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <div class="newsletter-box reveal">
+          <span class="eyebrow eyebrow--gold">Private Client List</span>
+          <h2 id="newsletter-heading" class="section-header__title">Receive Atelier Invitations</h2>
+          <p class="text-muted mt-3">
+            Early access to limited-run silk drops, private showroom appointments, and seasonal lookbooks.
+          </p>
+          <form class="newsletter-form" id="newsletter-form">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input id="newsletter-email" name="email" type="email" class="form-input" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn--primary">Subscribe</button>
+          </form>
+          <div id="newsletter-feedback" hidden></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="vybe-footer"></div>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

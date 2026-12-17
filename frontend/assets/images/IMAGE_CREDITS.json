@@ -1,0 +1,153 @@
+{
+  "note": "Editorial hero, atelier campaign, and 4 Shop the Look full-body images were AI-generated specifically for VYBE. Product lookbook images are licensed free-use photography from Unsplash, optimized locally to WebP/JPEG and designed to be replaced with studio photography in Supabase Storage.",
+  "generated_assets": [
+    "hero-campaign.webp",
+    "atelier-campaign.webp",
+    "look-01-midnight.webp",
+    "look-02-tailoring.webp",
+    "look-03-velvet-dusk.webp",
+    "look-04-ivory-studio.webp"
+  ],
+  "temporary_licensed_product_assets": [
+    {
+      "file": "silk-gown-front",
+      "source": "ola szkolda (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1779400204302-d2c3ed9d003d?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "silk-gown-alt",
+      "source": "ola szkolda (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1779398968962-b3ad149b57b6?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "ivory-midi-front",
+      "source": "Alina Bordunova (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1659522761084-79196b64abe4?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "ivory-midi-alt",
+      "source": "Elise Wilcox (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1621036382228-d728f0d09e33?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "oxblood-slip-front",
+      "source": "Nkululeko Mayiyane (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1773574488220-569921a63d39?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "oxblood-slip-alt",
+      "source": "Jennifer Kalenberg (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1773005695434-69abf20398cc?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "silk-blouse-front",
+      "source": "sombre (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1718278867451-0af1bcb0dfc5?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "silk-blouse-alt",
+      "source": "sombre (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1718278868077-653adf14e28a?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "merino-top-front",
+      "source": "Alex Larrondo (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1774897796206-69ff2088516d?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "merino-top-alt",
+      "source": "Alex Larrondo (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1774897795463-e6e4618a4997?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "organza-shirt-front",
+      "source": "Valeria Lendel (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1636153279424-cb5d1e00f5a2?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "organza-shirt-alt",
+      "source": "Peter Kokhanets (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1637248666034-d5f4e91870a3?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "wool-trouser-front",
+      "source": "Chyntia Juls (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1613915617430-8ab0fd7c6baf?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "wool-trouser-alt",
+      "source": "Vladimir Fedotov (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1580651214613-f4692d6d138f?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "satin-skirt-front",
+      "source": "Liviu Boldis (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1708363390847-b4af54f45273?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "satin-skirt-alt",
+      "source": "Lauro Rodriguez (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1664076458686-3449062080ac?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "crepe-pant-front",
+      "source": "ola szkolda (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1779406165962-7df12de281b1?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "crepe-pant-alt",
+      "source": "Diana Yildirim (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1722188423919-13925e2de861?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "cashmere-coat-front",
+      "source": "Omer Haktan Bulut (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1705798543468-5b951da25e1e?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "cashmere-coat-alt",
+      "source": "Omer Haktan Bulut (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1705798543441-37d6e3eb7ff3?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "boucle-jacket-front",
+      "source": "Mikhail Seleznev (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1795194878767-2a514864e448?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "boucle-jacket-alt",
+      "source": "ERNEST TARASOV (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1622023585366-dce239c89db2?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "peak-blazer-front",
+      "source": "Marvin Meyer (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1552772111-a678e1aadde5?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "peak-blazer-alt",
+      "source": "Onur Senay (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1668952135120-7d997b1b3778?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "calfskin-clutch-front",
+      "source": "777 S (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1630701875820-1250d036825d?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "calfskin-clutch-alt",
+      "source": "kimia kazemi (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1758542988969-39a10168b2ce?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "silk-scarf-front",
+      "source": "mojtaba mosayebzadeh (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1631785216030-719b59b0a033?auto=format&fit=crop&w=1080&q=85"
+    },
+    {
+      "file": "silk-scarf-alt",
+      "source": "Branislav Rodman (Unsplash)",
+      "url": "https://images.unsplash.com/photo-1777795530497-205664bbd965?auto=format&fit=crop&w=1080&q=85"
+    }
+  ]
+}

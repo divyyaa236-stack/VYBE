@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search — VYBE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/global.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body data-page="search">
+  <div id="vybe-header"></div>
+
+  <main id="main-content" class="section--tight">
+    <div class="container">
+      <header class="mb-6">
+        <span class="eyebrow">Archive Search</span>
+        <h1 class="section-header__title">Search VYBE</h1>
+        <form id="search-page-form" class="search-overlay__form mt-4" style="max-width:640px;">
+          <label for="search-page-input" class="sr-only">Search garments</label>
+          <input id="search-page-input" type="search" class="search-overlay__input" placeholder="Search silk, cashmere, blazer, gown...">
+          <button type="submit" class="btn btn--primary btn--sm">Search</button>
+        </form>
+        <p id="search-results-status" class="text-muted mt-3"></p>
+      </header>
+      <div class="product-grid" id="search-results-grid"></div>
+    </div>
+  </main>
+
+  <div id="vybe-footer"></div>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

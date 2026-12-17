@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — VYBE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/global.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body data-page="contact">
+  <div id="vybe-header"></div>
+  <main id="main-content" class="section">
+    <div class="container container--narrow">
+      <header class="mb-6">
+        <span class="eyebrow eyebrow--gold">Client Concierge</span>
+        <h1 class="section-header__title">Contact VYBE Atelier</h1>
+        <p class="text-muted mt-2">For private styling appointments, sizing advice, or order inquiries.</p>
+      </header>
+
+      <div class="checkout-grid">
+        <form id="contact-form" style="background:var(--bg-surface); border:1px solid var(--border-subtle); padding:var(--space-6);">
+          <div class="form-group">
+            <label class="form-label" for="ct-name">Full Name</label>
+            <input id="ct-name" class="form-input" type="text" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="ct-email">Email</label>
+            <input id="ct-email" class="form-input" type="email" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="ct-topic">Inquiry Topic</label>
+            <select id="ct-topic" class="form-select">
+              <option>Private Styling Appointment</option>
+              <option>Sizing &amp; Fit Guidance</option>
+              <option>Order &amp; Delivery Assistance</option>
+              <option>Press &amp; Editorial Loans</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="ct-msg">Message</label>
+            <textarea id="ct-msg" class="form-textarea" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary">Send Inquiry</button>
+          <div id="contact-feedback" hidden></div>
+        </form>
+
+        <aside class="summary-box">
+          <h2 style="font-size:var(--text-xl); margin-bottom:var(--space-3);">Mumbai Flagship Salon</h2>
+          <p class="text-muted" style="font-size:0.9rem;">
+            18 Kala Ghoda Precinct, Fort<br>Mumbai 400001, India<br><br>
+            Monday – Saturday: 11:00 AM – 7:30 PM IST<br>
+            concierge@vybe.luxury<br>
+            +91 22 4001 8800
+          </p>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <div id="vybe-footer"></div>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
