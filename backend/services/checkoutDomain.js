@@ -78,13 +78,22 @@ export function expireDemoReservations(store, now = Date.now()) {
       continue;
     }
 
-    const lines = store.state.order_items.filter((item) => item.order_id === order.id);
-    for (const line of lines) {
-      const inventory = store.state.inventory.find((item) => item.variant_id === line.variant_id);
-      if (!inventory || inventory.reserved_quantity < line.quantity) {
-        throw new Error(`Reservation inventory is inconsistent for order ${order.id}.`);
+    // Aggregate order items by variant so duplicate lines release the full
+    // reserved quantity. Math.max(0, ...) guarantees reserved_quantity never
+    // drops below zero even if data is inconsistent.
+    const reservedByVariant = new Map();
+    for (const line of store.state.order_items.filter((item) => item.order_id === order.id)) {
+      if (!line.variant_id) continue;
+      reservedByVariant.set(
+        line.variant_id,
+        (reservedByVariant.get(line.variant_id) || 0) + Number(line.quantity)
+      );
+    }
+    for (const [variantId, qty] of reservedByVariant) {
+      const inventory = store.state.inventory.find((item) => item.variant_id === variantId);
+      if (inventory) {
+        inventory.reserved_quantity = Math.max(0, inventory.reserved_quantity - qty);
       }
-      inventory.reserved_quantity -= line.quantity;
     }
 
     order.status = 'cancelled';

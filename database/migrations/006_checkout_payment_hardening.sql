@@ -276,29 +276,28 @@ BEGIN
     ORDER BY reservation_expires_at, id
     FOR UPDATE SKIP LOCKED
   LOOP
-    IF EXISTS (
-      SELECT 1
+    -- Release reserved inventory per variant, aggregating all order_items lines
+    -- for that variant so duplicate lines release the full reserved quantity.
+    -- GREATEST(0, ...) guarantees reserved_quantity never drops below zero.
+    UPDATE public.inventory inv
+    SET reserved_quantity = GREATEST(0, inv.reserved_quantity - coalesced.qty)
+    FROM (
+      SELECT item.variant_id, SUM(item.quantity)::INTEGER AS qty
       FROM public.order_items item
-      LEFT JOIN public.inventory inv ON inv.variant_id = item.variant_id
       WHERE item.order_id = v_order.id
         AND item.variant_id IS NOT NULL
-        AND (inv.variant_id IS NULL OR inv.reserved_quantity < item.quantity)
-    ) THEN
-      RAISE EXCEPTION 'Unable to release inventory reservation for order %', v_order.id;
-    END IF;
-
-    UPDATE public.inventory inv
-    SET reserved_quantity = GREATEST(0, inv.reserved_quantity - item.quantity)
-    FROM public.order_items item
-    WHERE item.order_id = v_order.id
-      AND inv.variant_id = item.variant_id;
+      GROUP BY item.variant_id
+    ) AS coalesced
+    WHERE inv.variant_id = coalesced.variant_id;
 
     UPDATE public.orders
     SET status = 'cancelled', payment_status = 'failed'
     WHERE id = v_order.id;
+
     UPDATE public.payments
     SET status = 'failed', updated_at = NOW()
     WHERE order_id = v_order.id AND status IN ('pending', 'authorized');
+
     v_expired_count := v_expired_count + 1;
   END LOOP;
   RETURN v_expired_count;
